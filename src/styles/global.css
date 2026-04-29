@@ -1,0 +1,56 @@
+:root {
+  --bg-1: #ffddb9;
+  --bg-2: #ffd0e2;
+  --bg-3: #bde8ff;
+  --text: #3b2a36;
+  --text-soft: #5f4a57;
+  --white: #ffffff;
+  --accent: #ff5ca8;
+  --accent-2: #ff9b42;
+  --success: #31bb74;
+  --danger: #ff4f70;
+  --glass: rgba(255, 255, 255, 0.55);
+  --shadow: 0 20px 40px rgba(189, 88, 120, 0.25);
+  --radius: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Trebuchet MS', 'Comic Sans MS', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, var(--bg-1), var(--bg-2), var(--bg-3));
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(255, 92, 168, 0.8);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
